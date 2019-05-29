@@ -1,1 +1,1 @@
-![](https://github.com/liduanjie/liduanjie/blob/master/mmexport1559133139813.jpg?raw=true)
+思想导师
